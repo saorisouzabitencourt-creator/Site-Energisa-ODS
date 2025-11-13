@@ -1,0 +1,26 @@
+/* --- NAVEGAÇÃO / HEADER --- */
+header {
+    background-color: var(--cor-titulo);
+    color: white;
+    padding: 15px 0;
+    box-shadow: var(--sombra-suave);
+    /* PROPRIEDADES PARA TORNAR O HEADER FIXO */
+    position: fixed; /* O cabeçalho fica fixo na tela */
+    top: 0; /* Fica no topo (0px de distância do topo) */
+    width: 100%; /* Ocupa a largura total da tela */
+    z-index: 1000; /* Garante que fique acima de outros elementos */
+}
+
+/* É NECESSÁRIO ADICIONAR MARGEM AO CORPO DA PÁGINA */
+body {
+    /* O valor de 70px deve ser maior que a altura do seu header */
+    margin-top: 70px; 
+    font-family: 'Arial', sans-serif;
+    color: var(--cor-texto);
+    background-color: var(--fundo-principal);
+    line-height: 1.6;
+    margin-left: 0;
+    margin-right: 0;
+    padding: 0;
+}
+/* ... o restante do CSS do header ... */
